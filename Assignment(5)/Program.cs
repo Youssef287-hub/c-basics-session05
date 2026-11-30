@@ -2,11 +2,18 @@
 
 namespace Assignment_5_
 {
+    enum Genre
+    {
+        Fiction,
+        NonFiction,
+        Science
+    }
     class Book
     {
         private string password = "secret";
         internal int copiesInStock = 5;
         public string Title;
+        public Genre Genre { get; set; }
     }
     internal class Program
     {
@@ -35,8 +42,14 @@ namespace Assignment_5_
 
             #region Question 3
             ///Add a public string Title; field to Book. Set it and print it from Main.
-            book.Title = "C# Programming";
-            Console.WriteLine(book.Title);
+            //book.Title = "C# Programming";
+            //Console.WriteLine(book.Title);
+            #endregion
+
+            #region Question 4
+            ///Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,assign it Genre.Science, and print it.
+            book.Genre = Genre.Science;
+            Console.WriteLine(book.Genre);
             #endregion
         }
     }
