@@ -3,6 +3,7 @@
     class Book
     {
         private string password = "secret";
+        internal int copiesInStock = 5;
     }
     internal class Program
     {
@@ -17,6 +18,16 @@
 
             // Error: password is inaccessible because it is private.
             // Private members can only be accessed inside their class(Book).
+            #endregion
+
+            #region Question 2
+            ///Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
+
+
+            Console.WriteLine(book.copiesInStock);
+
+            // Output: 5
+            // Internal members can be accessed within the same assembly.
             #endregion
         }
     }
