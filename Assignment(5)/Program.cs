@@ -1,9 +1,12 @@
-﻿namespace Assignment_5_
+﻿using System.Drawing;
+
+namespace Assignment_5_
 {
     class Book
     {
         private string password = "secret";
         internal int copiesInStock = 5;
+        public string Title;
     }
     internal class Program
     {
@@ -28,6 +31,12 @@
 
             // Output: 5
             // Internal members can be accessed within the same assembly.
+            #endregion
+
+            #region Question 3
+            ///Add a public string Title; field to Book. Set it and print it from Main.
+            book.Title = "C# Programming";
+            Console.WriteLine(book.Title);
             #endregion
         }
     }
